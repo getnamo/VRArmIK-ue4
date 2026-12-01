@@ -2,8 +2,8 @@
 
 #include "VRArmIKComponent.h"
 #include "SIOJConvert.h"
-#include "Runtime/Core/Public/Misc/Paths.h"
-#include "Runtime/Core/Public/Misc/FileHelper.h"
+#include "Misc/Paths.h"
+#include "Misc/FileHelper.h"
 
 UVRArmIKComponent::UVRArmIKComponent(const FObjectInitializer &init) : UActorComponent(init)
 {

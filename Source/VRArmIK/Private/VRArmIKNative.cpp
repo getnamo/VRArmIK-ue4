@@ -1,8 +1,8 @@
 // Copyright 2019-current Getnamo. All Rights Reserved.
 
 #include "VRArmIKNative.h"
-#include "App.h"
-#include "Runtime/Engine/Classes/Kismet/KismetMathLibrary.h"
+#include "Misc/App.h"
+#include "Kismet/KismetMathLibrary.h"
 
 //FVRArmIKNative
 FVROneArmIK::FVROneArmIK()
